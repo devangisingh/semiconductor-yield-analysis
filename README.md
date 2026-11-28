@@ -51,7 +51,6 @@ Most SECOM notebooks on GitHub go straight to a classifier. I wanted to treat it
 | `reports/SECOM_Yield_Report.xlsx` | Summary, business case (₹ scenario), yield trend, sensor screening, control limits, operating window, unit-level data |
 | `reports/SECOM_Yield_Pitch_Deck.pdf` / `.pptx` | 11-slide deck for a management audience |
 | `reports/Executive_Summary.md` | One-page summary |
-| `powerbi/POWERBI_BUILD_GUIDE.md` | Data model, DAX measures and page layout for the Power BI version |
 | `sql/` | Schema and analysis queries |
 
 ## Running it
@@ -65,7 +64,7 @@ This rebuilds the database, every CSV in `data/processed/`, the charts, the Exce
 
 ## Tools
 
-SQL (SQLite), Python (pandas, SciPy, Matplotlib, Seaborn), Excel, Power BI, Jupyter
+SQL (SQLite), Python (pandas, SciPy, Matplotlib, Seaborn), Excel, Jupyter
 
 ---
 Devangi Singh · [LinkedIn](https://www.linkedin.com/in/devangi-singh-b53743181) · Licence: MIT for the code and analysis; the SECOM data stays CC BY 4.0 with its authors.
