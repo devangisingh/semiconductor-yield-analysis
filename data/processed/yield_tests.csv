@@ -1,0 +1,4 @@
+question,chi_square,p_value,significant_at_5pct
+Ramp vs Stable phase,42.45,7.246096497952885e-11,Yes
+Shift (A/B/C),0.25,0.8808589669965129,No
+Weekday,7.96,0.24129453844006446,No

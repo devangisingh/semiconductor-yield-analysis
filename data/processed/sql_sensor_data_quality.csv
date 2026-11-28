@@ -1,0 +1,4 @@
+status,sensors,avg_missing_pct
+kept for analysis,446,1.6
+constant value,116,0.4
+missing in more than 50% of units,28,69.0

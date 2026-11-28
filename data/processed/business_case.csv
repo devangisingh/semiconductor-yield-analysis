@@ -1,0 +1,10 @@
+metric,value
+Hold-out units,611
+Share of units outside the window %,75.1227
+Fail rate outside the window %,5.66449
+Fail rate inside the window %,1.31579
+Scenario: share of outside units brought inside %,25
+Current yield (hold-out) %,95.4173
+Scenario yield %,96.2341
+Yield gain (percentage points),0.816715
+"Fails avoided per 10,000 units",81.6715

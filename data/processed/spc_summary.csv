@@ -1,0 +1,9 @@
+metric,value
+Stable-phase units,1222
+Stable-phase fails,54
+Units out of control on any confirmed sensor,40
+Fails among OOC units,4
+Share of all fails caught by 3-sigma SPC %,7.40741
+Fail rate OOC %,10
+Fail rate in control %,4.23012
+Fisher exact p-value,0.0957982

@@ -1,0 +1,3 @@
+phase,first_day,last_day,units,fails,yield_pct
+Ramp,2008-07-19,2008-08-20,345,50,85.51
+Stable,2008-08-21,2008-10-17,1222,54,95.58

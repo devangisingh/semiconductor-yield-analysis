@@ -1,0 +1,15 @@
+half,sensors_above_window,units,fails,fail_rate_pct
+Hold-out half,0,152,2,1.31579
+Hold-out half,1,237,11,4.64135
+Hold-out half,2,129,8,6.20155
+Hold-out half,3,47,2,4.25532
+Hold-out half,4,36,3,8.33333
+Hold-out half,5,6,1,16.6667
+Hold-out half,6,4,1,25
+Set-up half,0,186,1,0.537634
+Set-up half,1,150,9,6
+Set-up half,2,138,6,4.34783
+Set-up half,3,82,5,6.09756
+Set-up half,4,36,1,2.77778
+Set-up half,5,17,4,23.5294
+Set-up half,6,2,0,0

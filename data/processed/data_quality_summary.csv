@@ -1,0 +1,9 @@
+check,value
+Production units,1567
+Failed units,104
+Sensors in source,590
+Missing readings in source,41951
+Constant sensors (dropped),116
+Sensors >50% missing (dropped),28
+Sensors kept for analysis,446
+Readings loaded to fact_reading,688014
